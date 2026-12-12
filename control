@@ -1,0 +1,9 @@
+Package: com.custom.blacklaunchcover
+Name: BlackLaunchCover
+Version: 1.0.0
+Architecture: iphoneos-arm64
+Description: Covers the app loading screen with a black overlay.
+Maintainer: User
+Author: User
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000)
